@@ -1,0 +1,42 @@
+{
+  "freeze_sha256": "3cda3ddd252bde1bd34687ad6358f95472bd621428ca85187f11faf40962300d",
+  "test_labels_read": true,
+  "training_n": 186,
+  "test_n": 62,
+  "parameters_changed_after_test": false,
+  "results": [
+    {
+      "n": 62,
+      "TN": 19,
+      "FP": 1,
+      "FN": 12,
+      "TP": 30,
+      "accuracy": 0.7903225806451613,
+      "balanced_accuracy": 0.8321428571428571,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 0.95,
+      "roc_auc": 0.8238095238095239,
+      "family": "linear",
+      "C": 1.0,
+      "gamma": null,
+      "validation_balanced_accuracy": 0.7595238095238095
+    },
+    {
+      "n": 62,
+      "TN": 19,
+      "FP": 1,
+      "FN": 11,
+      "TP": 31,
+      "accuracy": 0.8064516129032258,
+      "balanced_accuracy": 0.844047619047619,
+      "sensitivity": 0.7380952380952381,
+      "specificity": 0.95,
+      "roc_auc": 0.8142857142857143,
+      "family": "rbf",
+      "C": 10.0,
+      "gamma": 10.0,
+      "validation_balanced_accuracy": 0.8047619047619048
+    }
+  ],
+  "teacher_prechecked_test": true
+}

@@ -1,0 +1,84 @@
+﻿{
+    "summary":  [
+                    {
+                        "dataset":  "train",
+                        "n":  186,
+                        "normal":  60,
+                        "abnormal":  126,
+                        "missing_cells":  0,
+                        "duplicate_ids":  0,
+                        "duplicate_feature_pairs":  0
+                    },
+                    {
+                        "dataset":  "validation",
+                        "n":  62,
+                        "normal":  20,
+                        "abnormal":  42,
+                        "missing_cells":  0,
+                        "duplicate_ids":  0,
+                        "duplicate_feature_pairs":  0
+                    }
+                ],
+    "train_class_ranges":  [
+                               {
+                                   "class":  "0",
+                                   "feature":  "pelvic_incidence",
+                                   "n":  60,
+                                   "min":  30.74,
+                                   "max":  89.83
+                               },
+                               {
+                                   "class":  "0",
+                                   "feature":  "degree_spondylolisthesis",
+                                   "n":  60,
+                                   "min":  -8.94,
+                                   "max":  19.85
+                               },
+                               {
+                                   "class":  "1",
+                                   "feature":  "pelvic_incidence",
+                                   "n":  126,
+                                   "min":  26.15,
+                                   "max":  129.83
+                               },
+                               {
+                                   "class":  "1",
+                                   "feature":  "degree_spondylolisthesis",
+                                   "n":  126,
+                                   "min":  -10.09,
+                                   "max":  418.54
+                               }
+                           ],
+    "train_validation_id_overlap":  0,
+    "largest_spondylolisthesis":  [
+                                      {
+                                          "sample_id":  "V076",
+                                          "pelvic_incidence":  "70.22",
+                                          "degree_spondylolisthesis":  "145.38",
+                                          "abnormal":  "1"
+                                      },
+                                      {
+                                          "sample_id":  "V096",
+                                          "pelvic_incidence":  "57.52",
+                                          "degree_spondylolisthesis":  "148.75",
+                                          "abnormal":  "1"
+                                      },
+                                      {
+                                          "sample_id":  "V116",
+                                          "pelvic_incidence":  "129.83",
+                                          "degree_spondylolisthesis":  "418.54",
+                                          "abnormal":  "1"
+                                      }
+                                  ],
+    "hashes":  [
+                   {
+                       "Path":  "D:\\学习\\博一\\ai课课件\\9. SVM\\data\\student\\train.csv",
+                       "Hash":  "BFFC890A0DCFDE5769FB7185648E001275EAA0D6196943AF872E31722DBA4648"
+                   },
+                   {
+                       "Path":  "D:\\学习\\博一\\ai课课件\\9. SVM\\data\\student\\validation.csv",
+                       "Hash":  "3AAA7522FDB7DF04ED8BFADB6D3ED3A52B6B9DB6C8BB72D4D23970F49AD6413D"
+                   }
+               ],
+    "runtime":  "5.1.26100.9818"
+}

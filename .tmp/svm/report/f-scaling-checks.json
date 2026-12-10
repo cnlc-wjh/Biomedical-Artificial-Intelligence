@@ -1,0 +1,11 @@
+{
+  "max_validation_score_difference": {
+    "False": 1.5376598755511461,
+    "True": 1.7763568394002505e-14
+  },
+  "changed_validation_predictions": {
+    "False": 19,
+    "True": 0
+  },
+  "max_standardized_validation_coordinate_difference": 6.661338147750939e-16
+}

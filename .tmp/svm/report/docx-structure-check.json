@@ -1,0 +1,24 @@
+{
+  "output": "D:\\学习\\博一\\ai课课件\\9. SVM\\SVM作业报告.docx",
+  "tables": 15,
+  "embedded_images": 9,
+  "sections": 9,
+  "headings": {
+    "Heading 1": 4,
+    "Heading 2": 14,
+    "Heading 3": 23
+  },
+  "images": [
+    ".tmp\\svm\\report\\a-training-scatter.png",
+    ".tmp\\svm\\report\\b-three-lines.png",
+    ".tmp\\svm\\report\\d-linear-six-panels.png",
+    ".tmp\\svm\\report\\e-gamma-six-panels.png",
+    ".tmp\\svm\\report\\e-C-six-panels.png",
+    ".tmp\\svm\\report\\e-kernels-six-panels.png",
+    ".tmp\\svm\\report\\f-scaling-score-comparison.png",
+    ".tmp\\svm\\report\\f-validation-selection.png",
+    ".tmp\\svm\\report\\f-test-confusion-matrices.png"
+  ],
+  "discussion_removed": true,
+  "personal_essay_removed": true
+}

@@ -1,0 +1,63 @@
+{
+  "features": [
+    "pelvic_incidence",
+    "degree_spondylolisthesis"
+  ],
+  "scaler_fit": "training records only (n=186)",
+  "split": "fixed course train/validation/test = 186/62/62; seed 9",
+  "selection_rule": "Within each family maximize validation balanced accuracy; ties: smaller C, then smaller gamma",
+  "linear_C": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "rbf_C": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "rbf_gamma": [
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "selected": [
+    {
+      "family": "linear",
+      "kernel": "linear",
+      "C": 1.0,
+      "gamma": null,
+      "validation_balanced_accuracy": 0.7595238095238095,
+      "TN": 18,
+      "FP": 2,
+      "FN": 16,
+      "TP": 26
+    },
+    {
+      "family": "rbf",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 10.0,
+      "validation_balanced_accuracy": 0.8047619047619048,
+      "TN": 16,
+      "FP": 4,
+      "FN": 8,
+      "TP": 34
+    }
+  ],
+  "prediction_threshold": 0,
+  "refit_with_validation": false,
+  "interpretation_questions": [
+    "How many normal/abnormal test records are misclassified?",
+    "Why does same-source performance not confirm performance at a new hospital?"
+  ],
+  "input_sha256": {
+    "data\\student\\train.csv": "bffc890a0dcfde5769fb7185648e001275eaa0d6196943af872e31722dba4648",
+    "data\\student\\validation.csv": "3aaa7522fdb7df04ed8bfadb6d3ed3a52b6b9db6c8bb72d4d23970f49ad6413d"
+  },
+  "test_labels_read": false
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "operation": "non_support",
+    "sample_id": "V072",
+    "score_change_max": 0.0,
+    "w_change": 0.0,
+    "b_change": 0.0
+  },
+  {
+    "operation": "support",
+    "sample_id": "V061",
+    "score_change_max": 0.4274535716720158,
+    "w_change": 0.15661740830568163,
+    "b_change": 0.1277518358449362
+  }
+]
