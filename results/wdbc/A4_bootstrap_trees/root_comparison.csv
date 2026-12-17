@@ -1,0 +1,6 @@
+﻿resample,draws,unique_records,root_feature,root_threshold,malignant_draws
+1,341,219,worst perimeter,113.1500015258789,116
+2,341,212,worst radius,16.795000076293945,119
+3,341,210,worst perimeter,105.95000076293945,135
+4,341,225,worst perimeter,105.95000076293945,131
+5,341,208,worst perimeter,113.75,126

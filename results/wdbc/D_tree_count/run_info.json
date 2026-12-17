@@ -1,0 +1,16 @@
+{
+  "seed": 1010,
+  "tree_counts": [
+    1,
+    10,
+    50,
+    100,
+    300
+  ],
+  "python": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:14:50) [MSC v.1942 64 bit (AMD64)]",
+  "sklearn": "1.8.0",
+  "input_sha256": {
+    "train": "37214ac7e40fcbe336e3f8d0b3567bd979d22ed7d734ce592b3d171ce05608b7",
+    "validation": "8df3d9aa50c9ab55b18ab9f2f0d87e17c12c4d1c4b8a53126644a25f2d9d809f"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "python": "3.12.15",
+  "executable": "D:\\anaconda\\envs\\highdim\\python.exe",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "features": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "label": "malignant",
+  "seed": 1010,
+  "criterion": "gini",
+  "depth_grid": [
+    1,
+    2,
+    3,
+    4,
+    null
+  ],
+  "preprocessing": "none",
+  "fixed_parameters": {
+    "splitter": "best",
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": null,
+    "class_weight": null,
+    "ccp_alpha": 0.0
+  },
+  "audit": {
+    "train": {
+      "rows": 341,
+      "label_counts": {
+        "0": 214,
+        "1": 127
+      },
+      "missing_cells": 0,
+      "duplicate_feature_rows": 0,
+      "sha256": "37214ac7e40fcbe336e3f8d0b3567bd979d22ed7d734ce592b3d171ce05608b7"
+    },
+    "validation": {
+      "rows": 114,
+      "label_counts": {
+        "0": 71,
+        "1": 43
+      },
+      "missing_cells": 0,
+      "duplicate_feature_rows": 0,
+      "sha256": "8df3d9aa50c9ab55b18ab9f2f0d87e17c12c4d1c4b8a53126644a25f2d9d809f"
+    },
+    "train_validation_id_overlap": 0,
+    "feature_ranges": {
+      "mean radius": {
+        "min": 7.76,
+        "max": 28.11
+      },
+      "mean texture": {
+        "min": 10.38,
+        "max": 39.28
+      },
+      "mean perimeter": {
+        "min": 47.92,
+        "max": 188.5
+      },
+      "mean area": {
+        "min": 181.0,
+        "max": 2501.0
+      },
+      "mean smoothness": {
+        "min": 0.05263,
+        "max": 0.1634
+      },
+      "mean compactness": {
+        "min": 0.03116,
+        "max": 0.3454
+      },
+      "mean concavity": {
+        "min": 0.0,
+        "max": 0.4268
+      },
+      "mean concave points": {
+        "min": 0.0,
+        "max": 0.2012
+      },
+      "mean symmetry": {
+        "min": 0.106,
+        "max": 0.2906
+      },
+      "mean fractal dimension": {
+        "min": 0.04996,
+        "max": 0.09744
+      },
+      "radius error": {
+        "min": 0.1166,
+        "max": 2.873
+      },
+      "texture error": {
+        "min": 0.3602,
+        "max": 3.896
+      },
+      "perimeter error": {
+        "min": 0.7714,
+        "max": 21.98
+      },
+      "area error": {
+        "min": 6.802,
+        "max": 542.2
+      },
+      "smoothness error": {
+        "min": 0.002667,
+        "max": 0.02333
+      },
+      "compactness error": {
+        "min": 0.003012,
+        "max": 0.1354
+      },
+      "concavity error": {
+        "min": 0.0,
+        "max": 0.396
+      },
+      "concave points error": {
+        "min": 0.0,
+        "max": 0.05279
+      },
+      "symmetry error": {
+        "min": 0.007882,
+        "max": 0.07895
+      },
+      "fractal dimension error": {
+        "min": 0.0008948,
+        "max": 0.02984
+      },
+      "worst radius": {
+        "min": 8.952,
+        "max": 36.04
+      },
+      "worst texture": {
+        "min": 12.87,
+        "max": 49.54
+      },
+      "worst perimeter": {
+        "min": 56.65,
+        "max": 251.2
+      },
+      "worst area": {
+        "min": 240.1,
+        "max": 4254.0
+      },
+      "worst smoothness": {
+        "min": 0.08409,
+        "max": 0.2226
+      },
+      "worst compactness": {
+        "min": 0.04619,
+        "max": 1.058
+      },
+      "worst concavity": {
+        "min": 0.0,
+        "max": 1.105
+      },
+      "worst concave points": {
+        "min": 0.0,
+        "max": 0.291
+      },
+      "worst symmetry": {
+        "min": 0.1565,
+        "max": 0.6638
+      },
+      "worst fractal dimension": {
+        "min": 0.05504,
+        "max": 0.2075
+      }
+    }
+  },
+  "trees": [
+    {
+      "max_depth": 1,
+      "actual_depth": 1,
+      "leaves": 2,
+      "root_feature": "worst perimeter",
+      "root_threshold": 105.95000076293945
+    },
+    {
+      "max_depth": 2,
+      "actual_depth": 2,
+      "leaves": 4,
+      "root_feature": "worst perimeter",
+      "root_threshold": 105.95000076293945
+    },
+    {
+      "max_depth": 3,
+      "actual_depth": 3,
+      "leaves": 7,
+      "root_feature": "worst perimeter",
+      "root_threshold": 105.95000076293945
+    },
+    {
+      "max_depth": 4,
+      "actual_depth": 4,
+      "leaves": 11,
+      "root_feature": "worst perimeter",
+      "root_threshold": 105.95000076293945
+    },
+    {
+      "max_depth": null,
+      "actual_depth": 7,
+      "leaves": 17,
+      "root_feature": "worst perimeter",
+      "root_threshold": 105.95000076293945
+    }
+  ],
+  "test_accessed": false
+}

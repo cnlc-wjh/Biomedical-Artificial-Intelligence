@@ -1,0 +1,436 @@
+feature_1,feature_2,correlation
+mean radius,mean texture,0.30919054817194624
+mean radius,mean perimeter,0.9979405376979142
+mean radius,mean area,0.9862726226547083
+mean radius,mean smoothness,0.17199539975878023
+mean radius,mean compactness,0.5116279517957063
+mean radius,mean concavity,0.7093327883390299
+mean radius,mean concave points,0.8394136108834327
+mean radius,mean symmetry,0.12290624555768351
+mean radius,mean fractal dimension,-0.3123940749542829
+mean radius,radius error,0.7093821904022529
+mean radius,texture error,-0.14063015836763024
+mean radius,perimeter error,0.7003051786865456
+mean radius,area error,0.7473788996985917
+mean radius,smoothness error,-0.2535511004501796
+mean radius,compactness error,0.20764228783331676
+mean radius,concavity error,0.22394317456225923
+mean radius,concave points error,0.3815818496415608
+mean radius,symmetry error,-0.12619905229074574
+mean radius,fractal dimension error,-0.049933217623165244
+mean radius,worst radius,0.9716983294894039
+mean radius,worst texture,0.27741775603809965
+mean radius,worst perimeter,0.9679110709949245
+mean radius,worst area,0.9412082052501303
+mean radius,worst smoothness,0.1194990731296051
+mean radius,worst compactness,0.40351634229446787
+mean radius,worst concavity,0.5607115005557438
+mean radius,worst concave points,0.7628271934015761
+mean radius,worst symmetry,0.1323083695729345
+mean radius,worst fractal dimension,-0.011934215790055063
+mean texture,mean perimeter,0.31322331082191046
+mean texture,mean area,0.2991683307968674
+mean texture,mean smoothness,-0.024236613835752274
+mean texture,mean compactness,0.21256186689603257
+mean texture,mean concavity,0.25926442951907985
+mean texture,mean concave points,0.2726234937717171
+mean texture,mean symmetry,0.041822772665286494
+mean texture,mean fractal dimension,-0.08388056192871608
+mean texture,radius error,0.24865675887190547
+mean texture,texture error,0.34524956799972256
+mean texture,perimeter error,0.24793686826028924
+mean texture,area error,0.23010982794585455
+mean texture,smoothness error,-0.06929823479763994
+mean texture,compactness error,0.15231421463845066
+mean texture,concavity error,0.09271953432492802
+mean texture,concave points error,0.1200258605196974
+mean texture,symmetry error,-0.03783585875395291
+mean texture,fractal dimension error,0.035905753755488115
+mean texture,worst radius,0.3378001322276628
+mean texture,worst texture,0.9041607210187731
+mean texture,worst perimeter,0.3390389152863554
+mean texture,worst area,0.3245679853713304
+mean texture,worst smoothness,0.04589669965342299
+mean texture,worst compactness,0.2550515844338002
+mean texture,worst concavity,0.2600040009656844
+mean texture,worst concave points,0.27854255764338465
+mean texture,worst symmetry,0.07240016636562566
+mean texture,worst fractal dimension,0.10452513684048328
+mean perimeter,mean area,0.9859556290653215
+mean perimeter,mean smoothness,0.20835392982266965
+mean perimeter,mean compactness,0.5603796258671344
+mean perimeter,mean concavity,0.7453038150600675
+mean perimeter,mean concave points,0.865263507865081
+mean perimeter,mean symmetry,0.1566332038072937
+mean perimeter,mean fractal dimension,-0.2635037810280883
+mean perimeter,radius error,0.7199161475398691
+mean perimeter,texture error,-0.12980336133326736
+mean perimeter,perimeter error,0.7169156692142256
+mean perimeter,area error,0.7554787537652679
+mean perimeter,smoothness error,-0.23393254660869203
+mean perimeter,compactness error,0.2513233323923342
+mean perimeter,concavity error,0.2558560707756664
+mean perimeter,concave points error,0.4088238411738035
+mean perimeter,symmetry error,-0.10263180671761665
+mean perimeter,fractal dimension error,-0.014745027882344107
+mean perimeter,worst radius,0.9708371695907373
+mean perimeter,worst texture,0.282341816434907
+mean perimeter,worst perimeter,0.9722225440002762
+mean perimeter,worst area,0.9412339179191919
+mean perimeter,worst smoothness,0.15026151351051212
+mean perimeter,worst compactness,0.44437011230129037
+mean perimeter,worst concavity,0.5945456127107953
+mean perimeter,worst concave points,0.786421953046752
+mean perimeter,worst symmetry,0.15764826575642368
+mean perimeter,worst fractal dimension,0.03004593767301975
+mean area,mean smoothness,0.18288937102214078
+mean area,mean compactness,0.5045213763193618
+mean area,mean concavity,0.7208409820304628
+mean area,mean concave points,0.8401239337291616
+mean area,mean symmetry,0.1248747123525797
+mean area,mean fractal dimension,-0.28398035157364504
+mean area,radius error,0.7689462638056749
+mean area,texture error,-0.10350123649141252
+mean area,perimeter error,0.7603099119006959
+mean area,area error,0.8189528956151669
+mean area,smoothness error,-0.18536153226984772
+mean area,compactness error,0.21642324939218108
+mean area,concavity error,0.23911073665689436
+mean area,concave points error,0.3770454246954226
+mean area,symmetry error,-0.08670501232685025
+mean area,fractal dimension error,-0.02659120193261068
+mean area,worst radius,0.9632730512858612
+mean area,worst texture,0.26198414946359316
+mean area,worst perimeter,0.9611098726691061
+mean area,worst area,0.9596772366585166
+mean area,worst smoothness,0.12215317371326018
+mean area,worst compactness,0.37871536139693207
+mean area,worst concavity,0.5436453308585449
+mean area,worst concave points,0.7362208648391964
+mean area,worst symmetry,0.10652701511035859
+mean area,worst fractal dimension,-0.018834705204066632
+mean smoothness,mean compactness,0.6809966344017984
+mean smoothness,mean concavity,0.5248843084388557
+mean smoothness,mean concave points,0.537960895415955
+mean smoothness,mean symmetry,0.5930350846583138
+mean smoothness,mean fractal dimension,0.6036128695900216
+mean smoothness,radius error,0.2952910306266386
+mean smoothness,texture error,0.08958125724126853
+mean smoothness,perimeter error,0.2912745178470797
+mean smoothness,area error,0.2385305016037517
+mean smoothness,smoothness error,0.34165601613144014
+mean smoothness,compactness error,0.35622725404760874
+mean smoothness,concavity error,0.2750614757896069
+mean smoothness,concave points error,0.3870899983006256
+mean smoothness,symmetry error,0.2304261507333
+mean smoothness,fractal dimension error,0.29421357432913653
+mean smoothness,worst radius,0.20753950256108783
+mean smoothness,worst texture,0.03547257589077806
+mean smoothness,worst perimeter,0.23337776305403454
+mean smoothness,worst area,0.20291766961674398
+mean smoothness,worst smoothness,0.8019301834735941
+mean smoothness,worst compactness,0.4913221969001033
+mean smoothness,worst concavity,0.4368069045613359
+mean smoothness,worst concave points,0.494287914711178
+mean smoothness,worst symmetry,0.4245145446292018
+mean smoothness,worst fractal dimension,0.4966296987677267
+mean compactness,mean concavity,0.872688904955135
+mean compactness,mean concave points,0.8236068030997492
+mean compactness,mean symmetry,0.5831251727876823
+mean compactness,mean fractal dimension,0.569453786736969
+mean compactness,radius error,0.4821666187862184
+mean compactness,texture error,0.03075807581498892
+mean compactness,perimeter error,0.5257578246347209
+mean compactness,area error,0.43864415131983286
+mean compactness,smoothness error,0.11539308054311148
+mean compactness,compactness error,0.7507439628237733
+mean compactness,concavity error,0.5744616041921636
+mean compactness,concave points error,0.6169102718157088
+mean compactness,symmetry error,0.23039195310592223
+mean compactness,fractal dimension error,0.5028875089178894
+mean compactness,worst radius,0.5311477250613466
+mean compactness,worst texture,0.22860701315664078
+mean compactness,worst perimeter,0.5829663394566686
+mean compactness,worst area,0.5031882609320704
+mean compactness,worst smoothness,0.5785776938268247
+mean compactness,worst compactness,0.8601519023010556
+mean compactness,worst concavity,0.8101425183813937
+mean compactness,worst concave points,0.8001385799381813
+mean compactness,worst symmetry,0.5106144877123165
+mean compactness,worst fractal dimension,0.6732070889412104
+mean concavity,mean concave points,0.9317188918160635
+mean concavity,mean symmetry,0.47269642494860564
+mean concavity,mean fractal dimension,0.3168685284340887
+mean concavity,radius error,0.6583725391508997
+mean concavity,texture error,0.04750984215779296
+mean concavity,perimeter error,0.6750778396996853
+mean concavity,area error,0.6368444828378993
+mean concavity,smoothness error,0.05952355867372676
+mean concavity,compactness error,0.6648593810709068
+mean concavity,concavity error,0.6916503165453574
+mean concavity,concave points error,0.6571437754599488
+mean concavity,symmetry error,0.15970704171452776
+mean concavity,fractal dimension error,0.4501363614854579
+mean concavity,worst radius,0.7145347116013286
+mean concavity,worst texture,0.2665567824103316
+mean concavity,worst perimeter,0.752063067707251
+mean concavity,worst area,0.7023821078610947
+mean concavity,worst smoothness,0.44177823314475073
+mean concavity,worst compactness,0.7389117810354909
+mean concavity,worst concavity,0.8759788597354424
+mean concavity,worst concave points,0.8602480114917155
+mean concavity,worst symmetry,0.3895688073389282
+mean concavity,worst fractal dimension,0.4833077338168698
+mean concave points,mean symmetry,0.41887841208764576
+mean concave points,mean fractal dimension,0.14725890680847561
+mean concave points,radius error,0.7064404933074961
+mean concave points,texture error,-0.019366048378491787
+mean concave points,perimeter error,0.7107006652735666
+mean concave points,area error,0.6892763871804282
+mean concave points,smoothness error,-0.008431150465275464
+mean concave points,compactness error,0.48780671650256985
+mean concave points,concavity error,0.463244686997153
+mean concave points,concave points error,0.6021345579408842
+mean concave points,symmetry error,0.07499311851202785
+mean concave points,fractal dimension error,0.24438231847172706
+mean concave points,worst radius,0.8426349920624189
+mean concave points,worst texture,0.2747215305210761
+mean concave points,worst perimeter,0.8655823562102823
+mean concave points,worst area,0.8197059210525814
+mean concave points,worst smoothness,0.439660799883689
+mean concave points,worst compactness,0.654604987410256
+mean concave points,worst concavity,0.7652015894746085
+mean concave points,worst concave points,0.9130412863584825
+mean concave points,worst symmetry,0.3500435859126532
+mean concave points,worst fractal dimension,0.33395344842965996
+mean symmetry,mean fractal dimension,0.5076370373949497
+mean symmetry,radius error,0.2577960559831742
+mean symmetry,texture error,0.14262832002280112
+mean symmetry,perimeter error,0.2627063071521326
+mean symmetry,area error,0.18452449510055619
+mean symmetry,smoothness error,0.19319918045040887
+mean symmetry,compactness error,0.41618394840152556
+mean symmetry,concavity error,0.35959309889973456
+mean symmetry,concave points error,0.3647628041740678
+mean symmetry,symmetry error,0.44686795562030895
+mean symmetry,fractal dimension error,0.35361714203829836
+mean symmetry,worst radius,0.14913123083379992
+mean symmetry,worst texture,0.06439418855667835
+mean symmetry,worst perimeter,0.17801310066943501
+mean symmetry,worst area,0.1391426405656714
+mean symmetry,worst smoothness,0.4391679857414464
+mean symmetry,worst compactness,0.4457792232834423
+mean symmetry,worst concavity,0.404352709049828
+mean symmetry,worst concave points,0.3747249833801742
+mean symmetry,worst symmetry,0.6886271351705046
+mean symmetry,worst fractal dimension,0.4302279264130972
+mean fractal dimension,radius error,-0.023878887652636013
+mean fractal dimension,texture error,0.21681643143470886
+mean fractal dimension,perimeter error,0.013056057763960323
+mean fractal dimension,area error,-0.10910953822298185
+mean fractal dimension,smoothness error,0.42778359988813086
+mean fractal dimension,compactness error,0.5901252807046554
+mean fractal dimension,concavity error,0.4614595755518579
+mean fractal dimension,concave points error,0.34799559309183625
+mean fractal dimension,symmetry error,0.38629515251894975
+mean fractal dimension,fractal dimension error,0.690500747030477
+mean fractal dimension,worst radius,-0.26289309247299386
+mean fractal dimension,worst texture,-0.044052130552569395
+mean fractal dimension,worst perimeter,-0.21550618474927877
+mean fractal dimension,worst area,-0.2444971279019421
+mean fractal dimension,worst smoothness,0.5203682803358971
+mean fractal dimension,worst compactness,0.47962776098869386
+mean fractal dimension,worst concavity,0.33131515082763885
+mean fractal dimension,worst concave points,0.14979515948413097
+mean fractal dimension,worst symmetry,0.3764393406535358
+mean fractal dimension,worst fractal dimension,0.7680332949033767
+radius error,texture error,0.18976028385609087
+radius error,perimeter error,0.974923225480936
+radius error,area error,0.9538633799114553
+radius error,smoothness error,0.14250524875824294
+radius error,compactness error,0.3470768979221985
+radius error,concavity error,0.37159948654643915
+radius error,concave points error,0.5170921518020097
+radius error,symmetry error,0.2342104665689694
+radius error,fractal dimension error,0.22204474548512482
+radius error,worst radius,0.72167673905067
+radius error,worst texture,0.15620332173744786
+radius error,worst perimeter,0.7261846813825342
+radius error,worst area,0.7610230429525638
+radius error,worst smoothness,0.0995703665452291
+radius error,worst compactness,0.25200269806614184
+radius error,worst concavity,0.3884630951067673
+radius error,worst concave points,0.5234084580330877
+radius error,worst symmetry,0.04278278424840783
+radius error,worst fractal dimension,0.004317250949092864
+texture error,perimeter error,0.19599265604857136
+texture error,area error,0.08832401754995492
+texture error,smoothness error,0.47070474792123085
+texture error,compactness error,0.24471004417162945
+texture error,concavity error,0.22326637139710337
+texture error,concave points error,0.2385883782986549
+texture error,symmetry error,0.404859866828194
+texture error,fractal dimension error,0.34620838488999806
+texture error,worst radius,-0.15205275969362814
+texture error,worst texture,0.37912028036484646
+texture error,worst perimeter,-0.14650464219726783
+texture error,worst area,-0.11510732539782231
+texture error,worst smoothness,-0.08066521926947257
+texture error,worst compactness,-0.11896009476837083
+texture error,worst concavity,-0.10624960085544066
+texture error,worst concave points,-0.16929597950342062
+texture error,worst symmetry,-0.14620482865041978
+texture error,worst fractal dimension,-0.0219715490452778
+perimeter error,area error,0.9425107535567027
+perimeter error,smoothness error,0.1284079626087034
+perimeter error,compactness error,0.39613266501703975
+perimeter error,concavity error,0.3893556645960475
+perimeter error,concave points error,0.5511688297879194
+perimeter error,symmetry error,0.26175118357222704
+perimeter error,fractal dimension error,0.2248250102534074
+perimeter error,worst radius,0.6991003112778598
+perimeter error,worst texture,0.15264563517913848
+perimeter error,worst perimeter,0.7218174310542538
+perimeter error,worst area,0.7370561110446288
+perimeter error,worst smoothness,0.08396925798328986
+perimeter error,worst compactness,0.2950727533874994
+perimeter error,worst concavity,0.4145031834434182
+perimeter error,worst concave points,0.5330848277699474
+perimeter error,worst symmetry,0.051694312353967556
+perimeter error,worst fractal dimension,0.03135177862392266
+area error,smoothness error,0.0668030925990974
+area error,compactness error,0.281545283602466
+area error,concavity error,0.2996719642337085
+area error,concave points error,0.4064601734305498
+area error,symmetry error,0.1317756910461167
+area error,fractal dimension error,0.12015636523894199
+area error,worst radius,0.7494568491820749
+area error,worst texture,0.1593319829631989
+area error,worst perimeter,0.75491604353559
+area error,worst area,0.808082021460408
+area error,worst smoothness,0.08969029546015704
+area error,worst compactness,0.2509527420131601
+area error,worst concavity,0.3899510369654529
+area error,worst concave points,0.5230354060694468
+area error,worst symmetry,0.02452145715899861
+area error,worst fractal dimension,-0.023140634558466197
+smoothness error,compactness error,0.27329067511783495
+smoothness error,concavity error,0.21216996416013556
+smoothness error,concave points error,0.2213148412761009
+smoothness error,symmetry error,0.49087692416560913
+smoothness error,fractal dimension error,0.36552292352621507
+smoothness error,worst radius,-0.2658521338477389
+smoothness error,worst texture,-0.12682019177807471
+smoothness error,worst perimeter,-0.25464675196044073
+smoothness error,worst area,-0.20739339395960565
+smoothness error,worst smoothness,0.3105543411533156
+smoothness error,worst compactness,-0.09004881835843946
+smoothness error,worst concavity,-0.11416719352835589
+smoothness error,worst concave points,-0.15508264699082108
+smoothness error,worst symmetry,-0.08895765350122363
+smoothness error,worst fractal dimension,0.09304568572734376
+compactness error,concavity error,0.7941908485408724
+compactness error,concave points error,0.6978484475645906
+compactness error,symmetry error,0.39164493797802935
+compactness error,fractal dimension error,0.7998225069176333
+compactness error,worst radius,0.20333638573816162
+compactness error,worst texture,0.12937700983237974
+compactness error,worst perimeter,0.2565103241637758
+compactness error,worst area,0.19888620810916977
+compactness error,worst smoothness,0.25634114004680947
+compactness error,worst compactness,0.6957853209310881
+compactness error,worst concavity,0.642144383461194
+compactness error,worst concave points,0.4745831865472419
+compactness error,worst symmetry,0.3031599146210592
+compactness error,worst fractal dimension,0.6170547169503245
+concavity error,concave points error,0.7653990164530036
+concavity error,symmetry error,0.30534574529714326
+concavity error,fractal dimension error,0.7880668341038959
+concavity error,worst radius,0.2125549966398864
+concavity error,worst texture,0.06896073761670778
+concavity error,worst perimeter,0.24961769372145207
+concavity error,worst area,0.2137957111227819
+concavity error,worst smoothness,0.17090254019351658
+concavity error,worst compactness,0.4750122458885177
+concavity error,worst concavity,0.6323028921974791
+concavity error,worst concave points,0.4391997349819437
+concavity error,worst symmetry,0.19331229654314327
+concavity error,worst fractal dimension,0.43772764447021145
+concave points error,symmetry error,0.31140360068796286
+concave points error,fractal dimension error,0.6170109870451441
+concave points error,worst radius,0.35758625748477
+concave points error,worst texture,0.041518810475847906
+concave points error,worst perimeter,0.3886452652423278
+concave points error,worst area,0.3400724228086948
+concave points error,worst smoothness,0.18665683811627146
+concave points error,worst compactness,0.4074168657653052
+concave points error,worst concavity,0.5059647165652172
+concave points error,worst concave points,0.5752907865125041
+concave points error,worst symmetry,0.10942102097217135
+concave points error,worst fractal dimension,0.2810218623148292
+symmetry error,fractal dimension error,0.38919242286497646
+symmetry error,worst radius,-0.1557346721171964
+symmetry error,worst texture,-0.13293186501815035
+symmetry error,worst perimeter,-0.13406752754552276
+symmetry error,worst area,-0.1325897477939514
+symmetry error,worst smoothness,-0.0047373304913923605
+symmetry error,worst compactness,0.03149322564906836
+symmetry error,worst concavity,-0.005517567069210218
+symmetry error,worst concave points,-0.07333253470655149
+symmetry error,worst symmetry,0.36098392199594603
+symmetry error,worst fractal dimension,0.07571697851548559
+fractal dimension error,worst radius,-0.04436128473508413
+fractal dimension error,worst texture,0.005864779502208379
+fractal dimension error,worst perimeter,-0.011021021044760368
+fractal dimension error,worst area,-0.030743838502411375
+fractal dimension error,worst smoothness,0.18498768316984202
+fractal dimension error,worst compactness,0.40484985213473523
+fractal dimension error,worst concavity,0.39647330400887054
+fractal dimension error,worst concave points,0.20864767218818012
+fractal dimension error,worst symmetry,0.14882248312845758
+fractal dimension error,worst fractal dimension,0.6001497006480105
+worst radius,worst texture,0.34180117341610533
+worst radius,worst perimeter,0.993773207050764
+worst radius,worst area,0.9827292671692286
+worst radius,worst smoothness,0.20436159607586338
+worst radius,worst compactness,0.45802333991091176
+worst radius,worst concavity,0.6019023267971443
+worst radius,worst concave points,0.7983056426378424
+worst radius,worst symmetry,0.2036440806509553
+worst radius,worst fractal dimension,0.06198315330971471
+worst texture,worst perimeter,0.3417082692466062
+worst texture,worst area,0.32678871331987946
+worst texture,worst smoothness,0.20439905217917625
+worst texture,worst compactness,0.3481884309474705
+worst texture,worst concavity,0.3426879063104232
+worst texture,worst concave points,0.34157355336490347
+worst texture,worst symmetry,0.19911782999812766
+worst texture,worst fractal dimension,0.21883609929102746
+worst perimeter,worst area,0.9774045041352418
+worst perimeter,worst smoothness,0.22326942764955848
+worst perimeter,worst compactness,0.508248305347221
+worst perimeter,worst concavity,0.642295326284182
+worst perimeter,worst concave points,0.8222611556980087
+worst perimeter,worst symmetry,0.22721888994605602
+worst perimeter,worst fractal dimension,0.10463479957960745
+worst area,worst smoothness,0.1945335077930746
+worst area,worst compactness,0.41772577487782836
+worst area,worst concavity,0.5673776053759636
+worst area,worst concave points,0.7526801040499795
+worst area,worst symmetry,0.1640871156758445
+worst area,worst fractal dimension,0.043455433252921526
+worst smoothness,worst compactness,0.5827783749833059
+worst smoothness,worst concavity,0.5191840156201373
+worst smoothness,worst concave points,0.540186316816863
+worst smoothness,worst symmetry,0.5220439816243182
+worst smoothness,worst fractal dimension,0.6182953701839771
+worst compactness,worst concavity,0.893976176466653
+worst compactness,worst concave points,0.7813903354465651
+worst compactness,worst symmetry,0.6192627812149032
+worst compactness,worst fractal dimension,0.8238868203317182
+worst concavity,worst concave points,0.857872911517157
+worst concavity,worst symmetry,0.524012483532672
+worst concavity,worst fractal dimension,0.6793421445589686
+worst concave points,worst symmetry,0.46594974177264215
+worst concave points,worst fractal dimension,0.47324458544728487
+worst symmetry,worst fractal dimension,0.556346679382278

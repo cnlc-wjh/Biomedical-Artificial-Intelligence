@@ -1,0 +1,60 @@
+{
+  "learning_rates": [
+    0.03,
+    0.1,
+    0.3
+  ],
+  "n_estimators": 300,
+  "max_depth": 3,
+  "seed": 1010,
+  "subsample": 1.0,
+  "loss": "log_loss",
+  "n_iter_no_change": null,
+  "features": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "fit_split": "train",
+  "evaluation_split": "validation",
+  "tie_rule": "earliest round with minimum validation log loss",
+  "python": "3.12.15 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:14:50) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "D:\\anaconda\\envs\\highdim\\python.exe",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "sha256": {
+    "train": "37214ac7e40fcbe336e3f8d0b3567bd979d22ed7d734ce592b3d171ce05608b7",
+    "validation": "8df3d9aa50c9ab55b18ab9f2f0d87e17c12c4d1c4b8a53126644a25f2d9d809f"
+  }
+}

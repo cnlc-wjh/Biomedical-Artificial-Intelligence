@@ -1,0 +1,18 @@
+{
+  "n": 5,
+  "repetitions": 1000,
+  "seed": 1010,
+  "theoretical_included": 0.6723199999999999,
+  "theoretical_oob": 0.3276800000000001,
+  "observed_included": 0.675,
+  "observed_oob": 0.325,
+  "python": "3.12.15",
+  "executable": "D:\\anaconda\\envs\\highdim\\python.exe",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8"
+  },
+  "input": "synthetic indices [1,2,3,4,5]",
+  "exact_enumeration_sequences": 3125
+}
